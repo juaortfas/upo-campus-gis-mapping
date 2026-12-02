@@ -1,0 +1,15 @@
+*.qgz~
+*.qgs~
+*.qlr~
+*.qml~
+*.bak
+*.gpkg-shm
+*.gpkg-wal
+*.sqlite-shm
+*.sqlite-wal
+*.journal
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.vscode/
